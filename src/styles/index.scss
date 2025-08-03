@@ -1,0 +1,78 @@
+@import "./_theme_colors";
+@import "./_theme_custom";
+@import "./_dates_picker";
+//
+@import "./header";
+
+/* Custom Date Picker Styles - Modern Design */
+.nc-calendar-date-picker-modern {
+  @apply w-full;
+  
+  .react-datepicker {
+    @apply border-0 shadow-none bg-transparent;
+    font-family: inherit;
+    width: 100%;
+  }
+  
+  .react-datepicker__header {
+    @apply hidden;
+  }
+  
+  .react-datepicker__navigation {
+    @apply hidden;
+  }
+  
+  .react-datepicker__month-container {
+    @apply w-full;
+  }
+  
+  .react-datepicker__month {
+    @apply m-0 p-6;
+  }
+  
+  .react-datepicker__week {
+    @apply flex justify-between mb-2;
+  }
+  
+  .react-datepicker__day {
+    @apply w-10 h-10 leading-10 m-0 rounded-xl transition-all duration-200 font-medium text-center cursor-pointer;
+    @apply hover:bg-[#4338ca] hover:text-white hover:shadow-md hover:scale-105;
+    @apply text-gray-700 bg-gray-50 border border-gray-100;
+  }
+  
+  .react-datepicker__day:hover {
+    @apply bg-[#4338ca] text-white transform scale-105 shadow-md;
+  }
+  
+  .react-datepicker__day--selected {
+    @apply bg-[#4338ca] text-white shadow-lg border-[#4338ca];
+  }
+  
+  .react-datepicker__day--selected:hover {
+    @apply bg-[#3730a3] text-white border-[#3730a3];
+  }
+  
+  .react-datepicker__day--today {
+    @apply bg-blue-50 text-[#4338ca] font-bold border-blue-200;
+  }
+  
+  .react-datepicker__day--disabled {
+    @apply text-gray-300 cursor-not-allowed bg-gray-100 border-gray-200;
+  }
+  
+  .react-datepicker__day--disabled:hover {
+    @apply bg-gray-100 text-gray-300 transform-none shadow-none border-gray-200;
+  }
+  
+  .react-datepicker__day--outside-month {
+    @apply text-gray-400 bg-transparent border-transparent;
+  }
+  
+  .react-datepicker__day--outside-month:hover {
+    @apply bg-transparent text-gray-400 transform-none shadow-none;
+  }
+  
+  .react-datepicker__triangle {
+    @apply hidden;
+  }
+}
